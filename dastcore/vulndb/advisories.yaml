@@ -12,79 +12,852 @@
 # level", not a confirmed exploit.
 
 advisories:
-  # --- Apache HTTP Server ---
-  - product: apache
-    cve: CVE-2021-41773
-    title: "Apache HTTP Server path traversal (and RCE with mod_cgi)"
-    affected: "==2.4.49"
-    fixed: "2.4.50"
-    severity: high
-    cwe: CWE-22
-    cvss: "7.5"
+- product: apache
+  cve: CVE-2021-41773
+  title: Apache HTTP Server path traversal (and RCE with mod_cgi)
+  affected: ==2.4.49
+  fixed: 2.4.50
+  severity: high
+  cwe: CWE-22
+  cvss: '7.5'
+- product: apache
+  cve: CVE-2021-42013
+  title: Apache HTTP Server path traversal / RCE (incomplete fix of CVE-2021-41773)
+  affected: '>=2.4.49,<2.4.51'
+  fixed: 2.4.51
+  severity: critical
+  cwe: CWE-22
+  cvss: '9.8'
+- product: apache
+  cve: CVE-2024-38474
+  title: Substitution encoding issue in mod_rewrite in Apache HTTP Server 2.4.59 and earlier allows attacker
+    to execute scripts i
+  affected: '>=2.4.0,<2.4.60'
+  fixed: 2.4.60
+  severity: critical
+  cwe: CWE-116
+  cvss: '9.8'
+  source: nvd
+- product: bootstrap
+  cve: CVE-2019-8331
+  title: Bootstrap cross-site scripting in tooltip/popover data-template (3.x)
+  affected: <3.4.1
+  fixed: 3.4.1
+  severity: medium
+  cwe: CWE-79
+  cvss: '6.1'
+- product: bootstrap
+  cve: CVE-2019-8331
+  title: Bootstrap cross-site scripting in tooltip/popover data-template (4.x)
+  affected: '>=4.0.0,<4.3.1'
+  fixed: 4.3.1
+  severity: medium
+  cwe: CWE-79
+  cvss: '6.1'
+- product: jquery
+  cve: CVE-2019-11358
+  title: jQuery prototype pollution via jQuery.extend
+  affected: <3.4.0
+  fixed: 3.4.0
+  severity: medium
+  cwe: CWE-1321
+  cvss: '6.1'
+- product: jquery
+  cve: CVE-2020-11022
+  title: jQuery cross-site scripting via untrusted HTML passed to DOM manipulation
+  affected: '>=1.2.0,<3.5.0'
+  fixed: 3.5.0
+  severity: medium
+  cwe: CWE-79
+  cvss: '6.1'
+- product: nginx
+  cve: CVE-2021-23017
+  title: nginx resolver off-by-one heap write
+  affected: '>=0.6.18,<1.21.0'
+  fixed: 1.21.0
+  severity: high
+  cwe: CWE-787
+  cvss: '7.7'
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: <=0.9.7
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.1c
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.2b
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.3
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.3a
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.4
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.5
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.5a
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.6
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.6a
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.6b
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.6c
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.6d
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.6e
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.6f
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.6g
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.6h
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.6i
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.6j
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.6k
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.6l
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.6m
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.7a
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.7b
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.7c
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.7d
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.7e
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.7f
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.7g
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.7h
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.7i
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.7j
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.8
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.8a
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2006-4339
+  title: A flaw was found in OpenSSL. When configured to use an RSA key with exponent 3, OpenSSL improperly
+    removes PKCS-1 paddin
+  affected: ==0.9.8b
+  fixed: the latest release
+  severity: critical
+  cwe: CWE-347
+  cvss: '9.1'
+  source: nvd
+- product: openssl
+  cve: CVE-2014-0160
+  title: OpenSSL Heartbleed information disclosure
+  affected: '>=1.0.1,<1.0.1g'
+  fixed: 1.0.1g
+  severity: high
+  cwe: CWE-125
+  cvss: '7.5'
+- product: openssl
+  cve: CVE-2016-2183
+  title: The DES and Triple DES ciphers, as used in the TLS, SSH, and IPSec protocols and other protocols
+    and products, have a bi
+  affected: ==1.0.1a
+  fixed: the latest release
+  severity: high
+  cwe: CWE-200
+  cvss: '7.5'
+  source: nvd
+- product: openssl
+  cve: CVE-2016-2183
+  title: The DES and Triple DES ciphers, as used in the TLS, SSH, and IPSec protocols and other protocols
+    and products, have a bi
+  affected: ==1.0.1b
+  fixed: the latest release
+  severity: high
+  cwe: CWE-200
+  cvss: '7.5'
+  source: nvd
+- product: openssl
+  cve: CVE-2016-2183
+  title: The DES and Triple DES ciphers, as used in the TLS, SSH, and IPSec protocols and other protocols
+    and products, have a bi
+  affected: ==1.0.1c
+  fixed: the latest release
+  severity: high
+  cwe: CWE-200
+  cvss: '7.5'
+  source: nvd
+- product: openssl
+  cve: CVE-2016-2183
+  title: The DES and Triple DES ciphers, as used in the TLS, SSH, and IPSec protocols and other protocols
+    and products, have a bi
+  affected: ==1.0.1d
+  fixed: the latest release
+  severity: high
+  cwe: CWE-200
+  cvss: '7.5'
+  source: nvd
+- product: openssl
+  cve: CVE-2016-2183
+  title: The DES and Triple DES ciphers, as used in the TLS, SSH, and IPSec protocols and other protocols
+    and products, have a bi
+  affected: ==1.0.1e
+  fixed: the latest release
+  severity: high
+  cwe: CWE-200
+  cvss: '7.5'
+  source: nvd
+- product: openssl
+  cve: CVE-2016-2183
+  title: The DES and Triple DES ciphers, as used in the TLS, SSH, and IPSec protocols and other protocols
+    and products, have a bi
+  affected: ==1.0.1f
+  fixed: the latest release
+  severity: high
+  cwe: CWE-200
+  cvss: '7.5'
+  source: nvd
+- product: openssl
+  cve: CVE-2016-2183
+  title: The DES and Triple DES ciphers, as used in the TLS, SSH, and IPSec protocols and other protocols
+    and products, have a bi
+  affected: ==1.0.1g
+  fixed: the latest release
+  severity: high
+  cwe: CWE-200
+  cvss: '7.5'
+  source: nvd
+- product: openssl
+  cve: CVE-2016-2183
+  title: The DES and Triple DES ciphers, as used in the TLS, SSH, and IPSec protocols and other protocols
+    and products, have a bi
+  affected: ==1.0.1h
+  fixed: the latest release
+  severity: high
+  cwe: CWE-200
+  cvss: '7.5'
+  source: nvd
+- product: openssl
+  cve: CVE-2016-2183
+  title: The DES and Triple DES ciphers, as used in the TLS, SSH, and IPSec protocols and other protocols
+    and products, have a bi
+  affected: ==1.0.1i
+  fixed: the latest release
+  severity: high
+  cwe: CWE-200
+  cvss: '7.5'
+  source: nvd
+- product: openssl
+  cve: CVE-2016-2183
+  title: The DES and Triple DES ciphers, as used in the TLS, SSH, and IPSec protocols and other protocols
+    and products, have a bi
+  affected: ==1.0.1j
+  fixed: the latest release
+  severity: high
+  cwe: CWE-200
+  cvss: '7.5'
+  source: nvd
+- product: openssl
+  cve: CVE-2016-2183
+  title: The DES and Triple DES ciphers, as used in the TLS, SSH, and IPSec protocols and other protocols
+    and products, have a bi
+  affected: ==1.0.1k
+  fixed: the latest release
+  severity: high
+  cwe: CWE-200
+  cvss: '7.5'
+  source: nvd
+- product: openssl
+  cve: CVE-2016-2183
+  title: The DES and Triple DES ciphers, as used in the TLS, SSH, and IPSec protocols and other protocols
+    and products, have a bi
+  affected: ==1.0.1l
+  fixed: the latest release
+  severity: high
+  cwe: CWE-200
+  cvss: '7.5'
+  source: nvd
+- product: openssl
+  cve: CVE-2016-2183
+  title: The DES and Triple DES ciphers, as used in the TLS, SSH, and IPSec protocols and other protocols
+    and products, have a bi
+  affected: ==1.0.1m
+  fixed: the latest release
+  severity: high
+  cwe: CWE-200
+  cvss: '7.5'
+  source: nvd
+- product: openssl
+  cve: CVE-2016-2183
+  title: The DES and Triple DES ciphers, as used in the TLS, SSH, and IPSec protocols and other protocols
+    and products, have a bi
+  affected: ==1.0.1n
+  fixed: the latest release
+  severity: high
+  cwe: CWE-200
+  cvss: '7.5'
+  source: nvd
+- product: openssl
+  cve: CVE-2016-2183
+  title: The DES and Triple DES ciphers, as used in the TLS, SSH, and IPSec protocols and other protocols
+    and products, have a bi
+  affected: ==1.0.1o
+  fixed: the latest release
+  severity: high
+  cwe: CWE-200
+  cvss: '7.5'
+  source: nvd
+- product: openssl
+  cve: CVE-2016-2183
+  title: The DES and Triple DES ciphers, as used in the TLS, SSH, and IPSec protocols and other protocols
+    and products, have a bi
+  affected: ==1.0.1p
+  fixed: the latest release
+  severity: high
+  cwe: CWE-200
+  cvss: '7.5'
+  source: nvd
+- product: openssl
+  cve: CVE-2016-2183
+  title: The DES and Triple DES ciphers, as used in the TLS, SSH, and IPSec protocols and other protocols
+    and products, have a bi
+  affected: ==1.0.1q
+  fixed: the latest release
+  severity: high
+  cwe: CWE-200
+  cvss: '7.5'
+  source: nvd
+- product: openssl
+  cve: CVE-2016-2183
+  title: The DES and Triple DES ciphers, as used in the TLS, SSH, and IPSec protocols and other protocols
+    and products, have a bi
+  affected: ==1.0.1r
+  fixed: the latest release
+  severity: high
+  cwe: CWE-200
+  cvss: '7.5'
+  source: nvd
+- product: openssl
+  cve: CVE-2016-2183
+  title: The DES and Triple DES ciphers, as used in the TLS, SSH, and IPSec protocols and other protocols
+    and products, have a bi
+  affected: ==1.0.1t
+  fixed: the latest release
+  severity: high
+  cwe: CWE-200
+  cvss: '7.5'
+  source: nvd
+- product: openssl
+  cve: CVE-2016-2183
+  title: The DES and Triple DES ciphers, as used in the TLS, SSH, and IPSec protocols and other protocols
+    and products, have a bi
+  affected: ==1.0.2a
+  fixed: the latest release
+  severity: high
+  cwe: CWE-200
+  cvss: '7.5'
+  source: nvd
+- product: openssl
+  cve: CVE-2016-2183
+  title: The DES and Triple DES ciphers, as used in the TLS, SSH, and IPSec protocols and other protocols
+    and products, have a bi
+  affected: ==1.0.2b
+  fixed: the latest release
+  severity: high
+  cwe: CWE-200
+  cvss: '7.5'
+  source: nvd
+- product: openssl
+  cve: CVE-2016-2183
+  title: The DES and Triple DES ciphers, as used in the TLS, SSH, and IPSec protocols and other protocols
+    and products, have a bi
+  affected: ==1.0.2c
+  fixed: the latest release
+  severity: high
+  cwe: CWE-200
+  cvss: '7.5'
+  source: nvd
+- product: openssl
+  cve: CVE-2016-2183
+  title: The DES and Triple DES ciphers, as used in the TLS, SSH, and IPSec protocols and other protocols
+    and products, have a bi
+  affected: ==1.0.2d
+  fixed: the latest release
+  severity: high
+  cwe: CWE-200
+  cvss: '7.5'
+  source: nvd
+- product: openssl
+  cve: CVE-2016-2183
+  title: The DES and Triple DES ciphers, as used in the TLS, SSH, and IPSec protocols and other protocols
+    and products, have a bi
+  affected: ==1.0.2e
+  fixed: the latest release
+  severity: high
+  cwe: CWE-200
+  cvss: '7.5'
+  source: nvd
+- product: openssl
+  cve: CVE-2016-2183
+  title: The DES and Triple DES ciphers, as used in the TLS, SSH, and IPSec protocols and other protocols
+    and products, have a bi
+  affected: ==1.0.2f
+  fixed: the latest release
+  severity: high
+  cwe: CWE-200
+  cvss: '7.5'
+  source: nvd
+- product: openssl
+  cve: CVE-2016-2183
+  title: The DES and Triple DES ciphers, as used in the TLS, SSH, and IPSec protocols and other protocols
+    and products, have a bi
+  affected: ==1.0.2h
+  fixed: the latest release
+  severity: high
+  cwe: CWE-200
+  cvss: '7.5'
+  source: nvd
+- product: openssl
+  cve: CVE-2025-15467
+  title: 'Issue summary: Parsing CMS AuthEnvelopedData or EnvelopedData message with
 
-  - product: apache
-    cve: CVE-2021-42013
-    title: "Apache HTTP Server path traversal / RCE (incomplete fix of CVE-2021-41773)"
-    affected: ">=2.4.49,<2.4.51"
-    fixed: "2.4.51"
-    severity: critical
-    cwe: CWE-22
-    cvss: "9.8"
+    maliciously crafted AEAD parameters can trigg'
+  affected: '>=3.0.0,<3.0.19'
+  fixed: 3.0.19
+  severity: high
+  cwe: CWE-787
+  cvss: '8.8'
+  source: nvd
+- product: openssl
+  cve: CVE-2025-15467
+  title: 'Issue summary: Parsing CMS AuthEnvelopedData or EnvelopedData message with
 
-  # --- nginx ---
-  - product: nginx
-    cve: CVE-2021-23017
-    title: "nginx resolver off-by-one heap write"
-    affected: ">=0.6.18,<1.21.0"
-    fixed: "1.21.0"
-    severity: high
-    cwe: CWE-787
-    cvss: "7.7"
+    maliciously crafted AEAD parameters can trigg'
+  affected: '>=3.1.0,<3.3.6'
+  fixed: 3.3.6
+  severity: high
+  cwe: CWE-787
+  cvss: '8.8'
+  source: nvd
+- product: openssl
+  cve: CVE-2025-15467
+  title: 'Issue summary: Parsing CMS AuthEnvelopedData or EnvelopedData message with
 
-  # --- OpenSSL (often exposed in the Server header) ---
-  - product: openssl
-    cve: CVE-2014-0160
-    title: "OpenSSL Heartbleed information disclosure"
-    affected: ">=1.0.1,<1.0.1g"
-    fixed: "1.0.1g"
-    severity: high
-    cwe: CWE-125
-    cvss: "7.5"
+    maliciously crafted AEAD parameters can trigg'
+  affected: '>=3.4.0,<3.4.4'
+  fixed: 3.4.4
+  severity: high
+  cwe: CWE-787
+  cvss: '8.8'
+  source: nvd
+- product: openssl
+  cve: CVE-2025-15467
+  title: 'Issue summary: Parsing CMS AuthEnvelopedData or EnvelopedData message with
 
-  # --- jQuery (client-side, from script assets) ---
-  - product: jquery
-    cve: CVE-2020-11022
-    title: "jQuery cross-site scripting via untrusted HTML passed to DOM manipulation"
-    affected: ">=1.2.0,<3.5.0"
-    fixed: "3.5.0"
-    severity: medium
-    cwe: CWE-79
-    cvss: "6.1"
+    maliciously crafted AEAD parameters can trigg'
+  affected: '>=3.5.0,<3.5.5'
+  fixed: 3.5.5
+  severity: high
+  cwe: CWE-787
+  cvss: '8.8'
+  source: nvd
+- product: openssl
+  cve: CVE-2025-15467
+  title: 'Issue summary: Parsing CMS AuthEnvelopedData or EnvelopedData message with
 
-  - product: jquery
-    cve: CVE-2019-11358
-    title: "jQuery prototype pollution via jQuery.extend"
-    affected: "<3.4.0"
-    fixed: "3.4.0"
-    severity: medium
-    cwe: CWE-1321
-    cvss: "6.1"
-
-  # --- Bootstrap (client-side, two affected branches) ---
-  - product: bootstrap
-    cve: CVE-2019-8331
-    title: "Bootstrap cross-site scripting in tooltip/popover data-template (3.x)"
-    affected: "<3.4.1"
-    fixed: "3.4.1"
-    severity: medium
-    cwe: CWE-79
-    cvss: "6.1"
-
-  - product: bootstrap
-    cve: CVE-2019-8331
-    title: "Bootstrap cross-site scripting in tooltip/popover data-template (4.x)"
-    affected: ">=4.0.0,<4.3.1"
-    fixed: "4.3.1"
-    severity: medium
-    cwe: CWE-79
-    cvss: "6.1"
+    maliciously crafted AEAD parameters can trigg'
+  affected: '>=3.6.0,<3.6.1'
+  fixed: 3.6.1
+  severity: high
+  cwe: CWE-787
+  cvss: '8.8'
+  source: nvd
+- product: php
+  cve: CVE-2024-3566
+  title: A command inject vulnerability allows an attacker to perform command injection on Windows applications
+    that indirectly d
+  affected: <8.1.28
+  fixed: 8.1.28
+  severity: critical
+  cwe: CWE-78
+  cvss: '9.8'
+  source: nvd
+- product: php
+  cve: CVE-2024-3566
+  title: A command inject vulnerability allows an attacker to perform command injection on Windows applications
+    that indirectly d
+  affected: '>=8.2.0,<8.2.18'
+  fixed: 8.2.18
+  severity: critical
+  cwe: CWE-78
+  cvss: '9.8'
+  source: nvd
+- product: php
+  cve: CVE-2024-3566
+  title: A command inject vulnerability allows an attacker to perform command injection on Windows applications
+    that indirectly d
+  affected: '>=8.3.0,<8.3.6'
+  fixed: 8.3.6
+  severity: critical
+  cwe: CWE-78
+  cvss: '9.8'
+  source: nvd
+- product: php
+  cve: CVE-2026-109618
+  title: PHP uses longjmp() for out-of-memory (OOM) errors to exit the current context and abort handling
+    of the request. Some co
+  affected: '>=7.3.0,<8.2.35'
+  fixed: 8.2.35
+  severity: critical
+  cwe: CWE-416
+  cvss: '9.8'
+  source: nvd
+- product: php
+  cve: CVE-2026-109618
+  title: PHP uses longjmp() for out-of-memory (OOM) errors to exit the current context and abort handling
+    of the request. Some co
+  affected: '>=8.3.0,<8.3.36'
+  fixed: 8.3.36
+  severity: critical
+  cwe: CWE-416
+  cvss: '9.8'
+  source: nvd
+- product: php
+  cve: CVE-2026-109618
+  title: PHP uses longjmp() for out-of-memory (OOM) errors to exit the current context and abort handling
+    of the request. Some co
+  affected: '>=8.4.0,<8.4.27'
+  fixed: 8.4.27
+  severity: critical
+  cwe: CWE-416
+  cvss: '9.8'
+  source: nvd
+- product: php
+  cve: CVE-2026-109618
+  title: PHP uses longjmp() for out-of-memory (OOM) errors to exit the current context and abort handling
+    of the request. Some co
+  affected: '>=8.5.0,<8.5.12'
+  fixed: 8.5.12
+  severity: critical
+  cwe: CWE-416
+  cvss: '9.8'
+  source: nvd
+- product: php
+  cve: CVE-2026-109619
+  title: PHP has various global state that temporarily points into request memory. In some scenarios,
+    global state may not be cor
+  affected: '>=5.4.0,<8.2.35'
+  fixed: 8.2.35
+  severity: high
+  cwe: CWE-416
+  cvss: '8.1'
+  source: nvd
+- product: php
+  cve: CVE-2026-109619
+  title: PHP has various global state that temporarily points into request memory. In some scenarios,
+    global state may not be cor
+  affected: '>=8.3.0,<8.3.36'
+  fixed: 8.3.36
+  severity: high
+  cwe: CWE-416
+  cvss: '8.1'
+  source: nvd
+- product: php
+  cve: CVE-2026-109619
+  title: PHP has various global state that temporarily points into request memory. In some scenarios,
+    global state may not be cor
+  affected: '>=8.4.0,<8.4.27'
+  fixed: 8.4.27
+  severity: high
+  cwe: CWE-416
+  cvss: '8.1'
+  source: nvd
+- product: php
+  cve: CVE-2026-109619
+  title: PHP has various global state that temporarily points into request memory. In some scenarios,
+    global state may not be cor
+  affected: '>=8.5.0,<8.5.12'
+  fixed: 8.5.12
+  severity: high
+  cwe: CWE-416
+  cvss: '8.1'
+  source: nvd
